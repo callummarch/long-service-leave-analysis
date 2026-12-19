@@ -1,0 +1,6 @@
+parameter,value,unit,note
+weekdays_per_year,260,days,52 weeks x 5 days
+australia_annual_leave,20,days,National Employment Standards: 4 weeks
+australia_public_holidays,10,days,Essay assumption; roughly 10 depending on jurisdiction (OECD PF2.3 lists 8)
+lsl_weeks_per_year,0.867,weeks,Modal accrual rate (8.67 weeks per 10 years)
+lsl_share_vested,0.25,share,Proxy from share of employees past their forfeit cliff (see R/01_tenure_graph1.R); a lower bound for the share of accrued leave that vests

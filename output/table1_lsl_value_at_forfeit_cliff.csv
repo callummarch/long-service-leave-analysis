@@ -1,0 +1,9 @@
+jurisdiction,vesting_years,pro_rata_years,forfeit_cliff_years,weeks_per_year,weeks_at_forfeit_cliff,awe_may_2026,series_id,value_at_forfeit_cliff,value_rounded
+Australian Capital Territory,7,5,7,0.867,6.07,2290.2,A84994802T,13902,13900
+New South Wales,10,5,10,0.867,8.67,2108.8,A84992594X,18283,18300
+Northern Territory,10,7,10,1.3,13,1984.1,A85005407X,25793,25800
+Queensland,10,7,10,0.867,8.67,2039.7,A84981626A,17684,17700
+South Australia,10,7,7,1.3,9.1,1970.2,A84989336X,17929,17900
+Tasmania,10,7,10,0.867,8.67,1846.3,A85000855L,16007,16000
+Victoria,7,NA,7,0.867,6.07,2041.1,A85006427A,12389,12400
+Western Australia,10,7,7,0.867,6.07,2227.4,A85006082F,13520,13500
