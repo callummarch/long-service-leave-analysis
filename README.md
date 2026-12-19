@@ -48,7 +48,6 @@ All files in `data/raw/` are unedited downloads from the original source.
 - A snapshot of current jobs, not completed tenures. It is not the share of jobs that eventually reach the cliff, and it is a lower bound for the share of accrued leave that vests.
 - State is place of residence, not place of work.
 - The employee count includes some workers covered by portable or Commonwealth schemes.
-- Shares are computed by summing counts across states, not by averaging state shares.
 
 **Graph 2**
 - Working days = 260 less statutory annual leave, public holidays and (for Australia) workforce-weighted long service leave.
